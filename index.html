@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Compra Realizada</title>
+  <style>
+    /* Reset básico */
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #000000; /* preto */
+      color: #d1c4e9; /* roxo claro */
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px; /* Espaço nas laterais para mobile */
+    }
+    .container {
+      background-color: #2e1a66; /* roxo escuro */
+      padding: 40px 50px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(46, 26, 102, 0.8);
+      max-width: 500px; /* Limita largura máxima para telas grandes */
+      width: 100%; /* Ocupa 100% da largura disponível até o max-width */
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    h1 {
+      font-weight: 700;
+      font-size: 2.2rem;
+      margin-bottom: 25px;
+      color: #b39ddb; /* lilás */
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap; /* Permite quebra de linha */
+      /* white-space removido para evitar corte */
+    }
+    /* Bolinha verde com V dentro */
+    .check-bubble {
+      width: 36px;
+      height: 36px;
+      background-color: #4caf50;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 8px #4caf50;
+      font-weight: 700;
+      color: white;
+      font-size: 22px;
+      user-select: none;
+      flex-shrink: 0;
+      animation: pulse 3s ease-in-out infinite;
+      font-family: Arial, sans-serif;
+    }
+    @keyframes pulse {
+      0%, 100% {
+        transform: scale(1);
+        box-shadow: 0 0 8px #4caf50;
+      }
+      50% {
+        transform: scale(1.1);
+        box-shadow: 0 0 16px #81c784;
+      }
+    }
+    p, .info-text {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      margin-bottom: 20px;
+      color: #d1c4e9;
+      white-space: pre-line;
+      text-align: left;
+      width: 100%;
+      max-width: 460px; /* Limita largura para melhor leitura */
+    }
+    .whatsapp-btn {
+      display: inline-block;
+      background-color: #25D366; /* verde WhatsApp */
+      color: #fff;
+      font-weight: 700;
+      padding: 15px 32px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 1.2rem;
+      box-shadow: 0 6px 12px rgba(37, 211, 102, 0.6);
+      transition: background-color 0.3s ease, box-shadow 0.3s ease;
+      margin-bottom: 24px;
+      text-align: center;
+      max-width: 460px;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    .whatsapp-btn:hover {
+      background-color: #1ebe57;
+      box-shadow: 0 8px 16px rgba(30, 190, 87, 0.8);
+    }
+    .info-note {
+      font-size: 0.9rem;
+      color: #b39ddb;
+      font-style: italic;
+      text-align: center;
+      max-width: 460px;
+      width: 100%;
+    }
+    /* Responsividade para telas menores */
+    @media (max-width: 600px) {
+      .container {
+        padding: 30px 25px; /* Menos padding para telas pequenas */
+      }
+      h1 {
+        font-size: 1.8rem;
+        gap: 8px;
+        white-space: normal; /* Permite quebra de linha */
+      }
+      .check-bubble {
+        width: 28px;
+        height: 28px;
+        font-size: 18px;
+      }
+      p, .info-text {
+        font-size: 1rem;
+        max-width: 100%; /* Usa toda largura disponível */
+      }
+      .whatsapp-btn {
+        font-size: 1rem;
+        max-width: 100%;
+        padding: 14px 24px;
+      }
+      .info-note {
+        font-size: 0.85rem;
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container" role="main">
+    <h1>
+      <span class="check-bubble" aria-hidden="true">✓</span>
+      Compra Realizada
+    </h1>
+    <p class="info-text">
+      Sua assinatura foi ativada com sucesso. Agora você tem acesso imediato a todos os nossos serviços exclusivos.
+    </p>
+    <p class="info-text">
+      Para receber seus dados de acesso (login e senha), envie uma mensagem pelo WhatsApp. Nossa equipe está pronta para fornecer suas credenciais instantaneamente e oferecer todo o suporte necessário.
+    </p>
+    <p class="info-text">
+      Garantimos um processo de acesso simplificado: além do login imediato, nossa equipe fornecerá orientações detalhadas para que você aproveite 100% dos benefícios do serviço, sem qualquer dificuldade.
+    </p>
+    <a 
+      href="https://wa.me/5562981563191?text=Olá,%20gostaria%20de%20receber%20meus%20dados%20de%20acesso." 
+      target="_blank" 
+      class="whatsapp-btn"
+      rel="noopener noreferrer"
+    >
+      Fale Conosco
+    </a>
+    <p class="info-note">
+      Em caso de dúvidas, nosso time de atendimento está à disposição para ajudar, com suporte 24 horas por dia.
+    </p>
+  </main>
+</body>
+</html>
